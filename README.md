@@ -2,6 +2,15 @@
 
 **Photovoltaic Energy Production Forecast Using Neural Networks and Real-World Data**
 
+> [!IMPORTANT]
+> **Project status: Research / Proof of Concept (PoC) — not actively maintained**
+>
+> This repository documents a research and development project completed as part of a postgraduate Data Science thesis in 2025. Its purpose is to demonstrate the methodology and feasibility of neural-network-based photovoltaic energy production forecasting using real-world data.
+>
+> It is not a production-ready, standalone or plug-and-play application. Running the experimental pipeline requires manual environment configuration, compatible software dependencies, suitable datasets and, where applicable, Solcast API credentials and adaptation to the specific PV installation, inverter and communication infrastructure.
+>
+> The repository is retained as a research reference and a foundation for further development. Compatibility with current software versions and external APIs is not guaranteed. The project is no longer actively maintained, and installation assistance or technical support is not provided.
+
 This repository contains a complete pipeline for predicting solar energy production using:
 - Real data from a Modbus-based inverter installation,
 - Solar irradiance forecasts from the Solcast API,
@@ -206,10 +215,10 @@ Visualizing intermediate results and predictions.
 Experimenting with data processing and model configurations.
 
 Note:
-This notebook is for development and learning purposes. The production workflow is implemented in Python scripts (main.py, predict.py, etc.). Use the notebook to extend or explore the project, but it is not required for regular use.
+This notebook is for development and learning purposes. The experimental forecasting workflow is implemented in Python scripts (main.py, predict.py, etc.). Use the notebook to extend or explore the project, but it is not required for regular use.
 
 **Note:**  
-This notebook is intended for development and experimentation. The production-ready code is organized in Python scripts (`main.py`, `predict.py`, etc.). You may use this notebook for further development or learning, but it is not required for running the production workflow.
+This notebook is intended for development and experimentation. The experimental forecasting code is organized in Python scripts (`main.py`, `predict.py`, etc.). You may use this notebook for further development or learning, but it is not required for running the experimental workflow.
 
 ### Example Scripts
 MQTT Data Collector Script (mqtt_data_collector.py)
